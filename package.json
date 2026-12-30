@@ -1,0 +1,15 @@
+{
+  "name": "generic-optimisation-moodboard",
+  "version": "1.0.0",
+  "description": "Review queues, decision cards and progress states for structured approvals.",
+  "private": false,
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "python": ">=3.9"
+  }
+}
